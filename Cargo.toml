@@ -11,3 +11,9 @@ lto = true
 opt-level = "s"
 strip = true
 codegen-units = 1
+
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+debug = false
